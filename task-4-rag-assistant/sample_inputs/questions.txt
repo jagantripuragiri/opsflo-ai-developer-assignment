@@ -1,0 +1,19 @@
+# Test questions for the RAG assistant (one per line, # = comment).
+# --- Supported by the documents
+How do I inspect a conveyor belt?
+What should I do if the conveyor belt starts vibrating?
+What causes unusual vibration?
+How frequently should components be inspected?
+What should I do before repairs?
+What is the recommended procedure for sensor calibration?
+The motor is overheating and smells like burning. What should I check?
+The temperature sensor is not displaying readings. How do I troubleshoot it?
+Why is my hydraulic pump making a whining noise?
+What PPE is required for hydraulic work?
+# --- Partially covered / edge cases
+How often should I replace hydraulic hoses and what oil grade should I use?
+What is the torque specification for the conveyor gearbox mounting bolts?
+# --- Not covered by the knowledge base (must be refused)
+Who invented the telephone?
+What is the capital of France?
+How do I reset my office laptop password?

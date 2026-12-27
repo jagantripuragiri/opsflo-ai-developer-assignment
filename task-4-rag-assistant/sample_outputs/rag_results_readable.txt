@@ -1,0 +1,526 @@
+============================================================================================
+QUESTION: How do I inspect a conveyor belt?
+--------------------------------------------------------------------------------------------
+RETRIEVED CHUNKS
+  [1] conveyor_belt_maintenance_manual.txt  (chunk 5, score 0.803, USED)
+      4. Monthly Inspection 4.1 Check roller and pulley alignment with a straight edge
+      or laser alignment tool. Pulleys must be square to the conveyor centreline
+      within 1 mm per 300 mm of pulley face width. 4.2 Inspect drive pulley l...
+  [2] preventive_maintenance_schedule.txt  (chunk 2, score 0.796, USED)
+      3. Weekly Tasks - Conveyor belts: check belt tension and sag, inspect belt
+      surface and splices, spin return idlers. - Emergency pull-cords on conveyors:
+      functional test (SC). - Hydraulic systems: inspect hoses for abrasion, bul...
+  [3] conveyor_belt_maintenance_manual.txt  (chunk 1, score 0.793, USED)
+      2. Daily Visual Inspection (performed by the operator at shift start) 2.1 Walk
+      the full length of the conveyor while it is running empty. 2.2 Check that the
+      belt runs centred on the head and tail pulleys. A belt that drifts mor...
+  [4] conveyor_belt_maintenance_manual.txt  (chunk 0, score 0.752, USED)
+      Conveyor Belt Maintenance Manual Equipment: Industrial belt conveyor (troughed
+      and flat belt types) Document type: Maintenance manual Revision: 3.2 1. Purpose
+      This manual describes routine inspection and maintenance of belt con...
+--------------------------------------------------------------------------------------------
+ANSWER  [status: answered]
+  Based on the provided maintenance manuals, conveyor belts can be inspected through daily
+  and weekly procedures. Always follow safety precautions to prevent injuries caused by
+  moving parts [4].
+
+  Here are the inspection procedures:
+
+  **Daily Visual Inspection (Performed by the operator at shift start while the conveyor
+  runs empty):**
+  1. Walk the full length of the conveyor [3].
+  2. Check that the belt runs centered on the head and tail pulleys (note that a belt
+  drifting more than 25 mm toward one side is mistracking and must be reported) [3].
+  3. Listen for squealing (which usually indicates a slipping belt or dry bearing) or
+  grinding and knocking (which usually indicates a seized or damaged roller/idler) [3].
+
+  **Weekly Tasks:**
+  4. Check belt tension and sag [2].
+  5. Inspect the belt surface and splices [2].
+  6. Spin return idlers [2].
+
+  *Note: The context does not contain information on how to perform monthly alignment or
+  monthly gearbox oil checks, as those cover rollers, pulleys, scrapers, and gearboxes
+  rather than the belt itself.*
+
+  Sources: conveyor_belt_maintenance_manual.txt, preventive_maintenance_schedule.txt
+  (retrieval 6 ms, generation 2693 ms)
+============================================================================================
+
+============================================================================================
+QUESTION: What should I do if the conveyor belt starts vibrating?
+--------------------------------------------------------------------------------------------
+RETRIEVED CHUNKS
+  [1] conveyor_belt_maintenance_manual.txt  (chunk 7, score 0.828, USED)
+      6. Belt Vibration Unusual vibration of a conveyor belt is usually caused by one
+      of the following, in order of likelihood: 6.1 Incorrect belt tension (too loose
+      causes flapping and slip, too tight overloads bearings). 6.2 Misali...
+  [2] conveyor_belt_maintenance_manual.txt  (chunk 1, score 0.753, USED)
+      2. Daily Visual Inspection (performed by the operator at shift start) 2.1 Walk
+      the full length of the conveyor while it is running empty. 2.2 Check that the
+      belt runs centred on the head and tail pulleys. A belt that drifts mor...
+  [3] conveyor_belt_maintenance_manual.txt  (chunk 8, score 0.750, USED)
+      6.6 A damaged splice that "slaps" each time it passes over a pulley. Corrective
+      action: stop the conveyor and apply lockout/tagout, check and adjust tension
+      (section 3.1), check alignment (section 4.1), spin rollers to find sei...
+  [4] preventive_maintenance_schedule.txt  (chunk 2, score 0.736, USED)
+      3. Weekly Tasks - Conveyor belts: check belt tension and sag, inspect belt
+      surface and splices, spin return idlers. - Emergency pull-cords on conveyors:
+      functional test (SC). - Hydraulic systems: inspect hoses for abrasion, bul...
+--------------------------------------------------------------------------------------------
+ANSWER  [status: answered]
+  If the conveyor belt starts vibrating, perform the following corrective actions:
+
+  1. Stop the conveyor and apply lockout/tagout [3].
+  2. Check and adjust the belt tension (referring to section 3.1) [3].
+  3. Check the alignment (referring to section 4.1) [3].
+  4. Spin the rollers to find any seized ones [3].
+  5. Clean the pulleys [3].
+  6. Tighten the frame bolts [3].
+
+  If vibration continues after performing these checks, inspect the drive bearings and the
+  gearbox (see the troubleshooting guide) [3].
+
+  Sources: conveyor_belt_maintenance_manual.txt
+  (retrieval 13 ms, generation 1084 ms)
+============================================================================================
+
+============================================================================================
+QUESTION: What causes unusual vibration?
+--------------------------------------------------------------------------------------------
+RETRIEVED CHUNKS
+  [1] electric_motor_troubleshooting_guide.txt  (chunk 6, score 0.795, USED)
+      5. Abnormal Noise and Vibration in Motors 5.1 Humming that changes with load
+      usually has an electrical cause (imbalance, loose winding). 5.2 Rumbling or
+      growling that continues when the power is switched off while the motor is ...
+  [2] conveyor_belt_maintenance_manual.txt  (chunk 7, score 0.778, USED)
+      6. Belt Vibration Unusual vibration of a conveyor belt is usually caused by one
+      of the following, in order of likelihood: 6.1 Incorrect belt tension (too loose
+      causes flapping and slip, too tight overloads bearings). 6.2 Misali...
+  [3] hydraulic_system_maintenance.txt  (chunk 5, score 0.646, USED)
+      6. Troubleshooting 6.1 Noisy pump (whining or rattling): usually cavitation from
+      low oil level, a clogged suction strainer, or cold oil; or aeration from an air
+      leak on the suction side. 6.2 System overheating: relief valve set...
+  [4] electric_motor_troubleshooting_guide.txt  (chunk 2, score 0.645, USED)
+      2.2 Blocked cooling: Check that the fan cover is not clogged with dust and the
+      cooling fan is intact. Clean fins with compressed air. 2.3 Phase imbalance or
+      single phasing: Measure the voltage between phases. Imbalance above 2%...
+--------------------------------------------------------------------------------------------
+ANSWER  [status: answered]
+  Based on the provided context, unusual vibration can be caused by the following:
+
+  **Motor Vibration:**
+  * Misalignment of the motor and load shaft coupling [1].
+  * An unbalanced fan or pulley [1].
+  * A loose base [1].
+
+  **Conveyor Belt Vibration:**
+  * Incorrect belt tension (too loose causes flapping and slip, too tight overloads
+  bearings) [2].
+  * Misaligned rollers or pulleys causing the belt to oscillate sideways [2].
+  * A damaged, seized, or out-of-round roller [2].
+  * Material build-up on pulleys or rollers [2].
+  * Worn or loose pulley bearings, or loose mounting bolts on the frame [2].
+  * A damaged splice that "slaps" each time it passes over a pulley [2].
+
+  Sources: conveyor_belt_maintenance_manual.txt, electric_motor_troubleshooting_guide.txt
+  (retrieval 10 ms, generation 1533 ms)
+============================================================================================
+
+============================================================================================
+QUESTION: How frequently should components be inspected?
+--------------------------------------------------------------------------------------------
+RETRIEVED CHUNKS
+  [1] preventive_maintenance_schedule.txt  (chunk 6, score 0.788, USED)
+      9. Inspection Frequency Rationale Components with high wear rates or safety
+      impact (belts, emergency stops, hydraulic hoses) are inspected most often.
+      Intervals may be shortened for equipment running three shifts or in dusty, w...
+  [2] preventive_maintenance_schedule.txt  (chunk 4, score 0.732, USED)
+      5. Quarterly Tasks (every 3 months) - Temperature sensors and transmitters:
+      calibration check against a reference thermometer (see Sensor Calibration
+      Procedure). - Pressure transmitters: zero and span check. - Hydraulic oil: ta...
+  [3] hydraulic_system_maintenance.txt  (chunk 4, score 0.694, USED)
+      5. Hose Inspection 5.1 Inspect hoses weekly for abrasion, cracking, bulging and
+      leaking fittings. 5.2 Never check for leaks with your hand. Pinhole leaks can
+      inject oil under the skin; use a piece of cardboard. 5.3 Replace hose...
+  [4] preventive_maintenance_schedule.txt  (chunk 5, score 0.688, USED)
+      7. Every 6 Months - Electric motors above 7.5 kW: insulation resistance test,
+      recorded for trending. - Couplings: check alignment of motor and gearbox shafts.
+      - Safety interlocks on guards: full functional test (SC). 8. Annuall...
+--------------------------------------------------------------------------------------------
+ANSWER  [status: answered]
+  Based on the provided context:
+
+  * **Components with high wear rates or safety impact** (such as belts, emergency stops,
+  and hydraulic hoses) are inspected **most often** [1].
+    * Specifically, hydraulic hoses must be inspected **weekly** for abrasion, cracking,
+  bulging, and leaking fittings [3.1].
+  * **Inspection intervals** may be shortened for equipment running three shifts or
+  operating in dusty, wet, or high-temperature environments [1].
+  * **Intervals** should be reviewed every year using breakdown history from the CMMS [1].
+
+  *(Note: The context does not provide specific inspection frequencies for every
+  individual component type beyond what is noted above.)*
+
+  Sources: preventive_maintenance_schedule.txt
+  (retrieval 11 ms, generation 1536 ms)
+============================================================================================
+
+============================================================================================
+QUESTION: What should I do before repairs?
+--------------------------------------------------------------------------------------------
+RETRIEVED CHUNKS
+  [1] machine_safety_lockout_tagout.txt  (chunk 2, score 0.730, USED)
+      3. Steps to Perform Before Any Repair (Lockout/Tagout Sequence) Step 1 -
+      Prepare: Identify all energy sources of the machine: electrical, hydraulic,
+      pneumatic, mechanical (springs, raised parts, flywheels), thermal and
+      chemical...
+  [2] conveyor_belt_maintenance_manual.txt  (chunk 4, score 0.696, USED)
+      3.3 Inspect the belt surface for cuts, cracks, frayed edges and worn cover. Cuts
+      longer than 50 mm or exposing the carcass require replacement or vulcanised
+      repair. 3.4 Inspect mechanical splices for lifting or missing fastener...
+  [3] hydraulic_system_maintenance.txt  (chunk 4, score 0.643, USED)
+      5. Hose Inspection 5.1 Inspect hoses weekly for abrasion, cracking, bulging and
+      leaking fittings. 5.2 Never check for leaks with your hand. Pinhole leaks can
+      inject oil under the skin; use a piece of cardboard. 5.3 Replace hose...
+  [4] hydraulic_system_maintenance.txt  (chunk 6, score 0.637, USED)
+      6.5 External leaks: tighten fittings with the system depressurised; replace
+      damaged seals or hoses.
+--------------------------------------------------------------------------------------------
+ANSWER  [status: answered]
+  To perform any repair, you must follow the lockout/tagout sequence before beginning [1]:
+
+  1. **Prepare:** Identify all energy sources of the machine: electrical, hydraulic,
+  pneumatic, mechanical (springs, raised parts, flywheels), thermal, and chemical [1].
+  2. **Notify:** Inform the operator and all affected employees that the machine will be
+  shut down and locked out [1].
+  3. **Shut down:** Stop the machine using the normal stopping procedure (not the
+  emergency stop, unless in an emergency) [1].
+
+  Sources: machine_safety_lockout_tagout.txt
+  (retrieval 10 ms, generation 2728 ms)
+============================================================================================
+
+============================================================================================
+QUESTION: What is the recommended procedure for sensor calibration?
+--------------------------------------------------------------------------------------------
+RETRIEVED CHUNKS
+  [1] sensor_calibration_procedure.txt  (chunk 2, score 0.814, USED)
+      4. Recommended Procedure for Temperature Sensor Calibration 4.1 Inform the
+      operator and put the control loop into manual mode so the calibration does not
+      disturb the process. Apply lockout/tagout if the sensor must be removed f...
+  [2] preventive_maintenance_schedule.txt  (chunk 4, score 0.767, USED)
+      5. Quarterly Tasks (every 3 months) - Temperature sensors and transmitters:
+      calibration check against a reference thermometer (see Sensor Calibration
+      Procedure). - Pressure transmitters: zero and span check. - Hydraulic oil: ta...
+  [3] sensor_calibration_procedure.txt  (chunk 1, score 0.746, USED)
+      2. Calibration Frequency - Process temperature sensors: every 3 months. -
+      Safety-related temperature and pressure sensors: every 12 months full
+      calibration, plus the quarterly check. - Sensors that have been replaced,
+      dropped o...
+  [4] sensor_calibration_procedure.txt  (chunk 0, score 0.742, USED)
+      Sensor Calibration and Troubleshooting Procedure Equipment: Temperature sensors
+      (RTD PT100 and thermocouple type K), pressure transmitters, proximity sensors
+      Document type: Operating procedure Revision: 1.4 1. Why Calibration M...
+--------------------------------------------------------------------------------------------
+ANSWER  [status: answered]
+  To perform temperature sensor calibration, follow these steps:
+
+  1. Inform the operator and put the control loop into manual mode to avoid disturbing the
+  process [1].
+  2. Apply lockout/tagout if the sensor must be removed from the equipment [1].
+  3. Remove the sensor from its thermowell and insert it into the dry-block calibrator
+  next to the reference probe [1].
+  4. Check at least three points across the operating range (for example, 0, 50, and 100
+  degrees Celsius), allowing the reading to stabilise for 5 minutes at each point [1].
+
+  Sources: sensor_calibration_procedure.txt
+  (retrieval 13 ms, generation 1828 ms)
+============================================================================================
+
+============================================================================================
+QUESTION: The motor is overheating and smells like burning. What should I check?
+--------------------------------------------------------------------------------------------
+RETRIEVED CHUNKS
+  [1] electric_motor_troubleshooting_guide.txt  (chunk 3, score 0.781, USED)
+      2.5 Too many starts per hour: Frequent starts heat the windings. Check the
+      process control logic. 2.6 Bearing failure: A failing bearing increases friction
+      and heat at the drive end. Check bearing noise and temperature. If the ...
+  [2] electric_motor_troubleshooting_guide.txt  (chunk 1, score 0.743, USED)
+      2. Motor Overheating Normal frame temperature for a class F insulated motor is
+      up to 80 degrees Celsius measured on the frame. If the frame is too hot to touch
+      for more than a few seconds, or the thermal protection trips, treat...
+  [3] electric_motor_troubleshooting_guide.txt  (chunk 2, score 0.727, USED)
+      2.2 Blocked cooling: Check that the fan cover is not clogged with dust and the
+      cooling fan is intact. Clean fins with compressed air. 2.3 Phase imbalance or
+      single phasing: Measure the voltage between phases. Imbalance above 2%...
+  [4] electric_motor_troubleshooting_guide.txt  (chunk 4, score 0.711, USED)
+      3. Motor Will Not Start 3.1 Check that the supply is present at the starter and
+      the isolator is on. 3.2 Check control circuit fuses and the overload relay;
+      reset the overload only after finding the cause of the trip. 3.3 Check ...
+--------------------------------------------------------------------------------------------
+ANSWER  [status: answered]
+  Based on the provided context, if the motor emits a burning smell, you must take the
+  following safety and inspection steps:
+
+  1. Stop the motor immediately [1].
+  2. Isolate the supply [1].
+  3. Do not restart the motor until the windings have been tested with an insulation
+  resistance tester [1].
+
+  To determine the cause of the overheating, check the following potential issues
+  described in the guide:
+  * **Overload:** Measure the running current on all three phases with a clamp meter and
+  compare it with the full-load current (FLC) on the nameplate [2].
+  * **Blocked cooling:** Check that the fan cover is not clogged with dust and the cooling
+  fan is intact [3].
+  * **Phase imbalance or single phasing:** Measure the voltage between phases, and check
+  for a missing phase such as a blown fuse or loose terminal [3].
+  * **Supply voltage:** Check that the voltage is within plus or minus 10% of the
+  nameplate value [3].
+  * **Starts per hour:** Check the process control logic for too many starts per hour
+  [1][3].
+  * **Bearing failure:** Check bearing noise and temperature [1].
+
+  Sources: electric_motor_troubleshooting_guide.txt
+  (retrieval 15 ms, generation 1620 ms)
+============================================================================================
+
+============================================================================================
+QUESTION: The temperature sensor is not displaying readings. How do I troubleshoot it?
+--------------------------------------------------------------------------------------------
+RETRIEVED CHUNKS
+  [1] sensor_calibration_procedure.txt  (chunk 5, score 0.814, USED)
+      5. Temperature Sensor Not Displaying Readings 5.1 Check the HMI or display for
+      an error such as "open circuit", "out of range" or a reading stuck at a fixed
+      value. 5.2 Check wiring at the sensor head and the input card for loos...
+  [2] sensor_calibration_procedure.txt  (chunk 3, score 0.715, USED)
+      4.4 Record the sensor reading (or transmitter output in mA) and the reference
+      reading at each point. 4.5 Acceptable error: within plus or minus 0.5 degrees
+      Celsius for RTD PT100 sensors and within plus or minus 2.2 degrees Cels...
+  [3] sensor_calibration_procedure.txt  (chunk 2, score 0.702, USED)
+      4. Recommended Procedure for Temperature Sensor Calibration 4.1 Inform the
+      operator and put the control loop into manual mode so the calibration does not
+      disturb the process. Apply lockout/tagout if the sensor must be removed f...
+  [4] machine_safety_lockout_tagout.txt  (chunk 4, score 0.695, USED)
+      Step 7 - Verify (try-out): Press the start button to confirm the machine does
+      not start, test for absence of voltage with an approved tester, and check that
+      pressure gauges read zero. Return the controls to OFF after the try-ou...
+--------------------------------------------------------------------------------------------
+ANSWER  [status: answered]
+  To troubleshoot a temperature sensor that is not displaying readings, follow these
+  steps:
+
+  1. Check the HMI or display for an error message such as "open circuit", "out of range",
+  or a reading stuck at a fixed value [1].
+  2. Check the wiring at the sensor head and the input card for loose, corroded, or broken
+  connections [1].
+  3. For RTDs, measure the resistance at the sensor (about 100 ohms at 0°C and about 138.5
+  ohms at 100°C). Note that an infinite reading indicates an open circuit due to a broken
+  element or wire [1].
+  4. For thermocouples, check the polarity, as reversed wires will cause the reading to
+  move in the wrong direction [1].
+
+  Sources: sensor_calibration_procedure.txt
+  (retrieval 15 ms, generation 1824 ms)
+============================================================================================
+
+============================================================================================
+QUESTION: Why is my hydraulic pump making a whining noise?
+--------------------------------------------------------------------------------------------
+RETRIEVED CHUNKS
+  [1] hydraulic_system_maintenance.txt  (chunk 5, score 0.825, USED)
+      6. Troubleshooting 6.1 Noisy pump (whining or rattling): usually cavitation from
+      low oil level, a clogged suction strainer, or cold oil; or aeration from an air
+      leak on the suction side. 6.2 System overheating: relief valve set...
+  [2] electric_motor_troubleshooting_guide.txt  (chunk 6, score 0.669, USED)
+      5. Abnormal Noise and Vibration in Motors 5.1 Humming that changes with load
+      usually has an electrical cause (imbalance, loose winding). 5.2 Rumbling or
+      growling that continues when the power is switched off while the motor is ...
+  [3] hydraulic_system_maintenance.txt  (chunk 2, score 0.641, USED)
+      3. Shutdown Procedure 3.1 Return all actuators to their rest position and lower
+      any raised loads. 3.2 Stop the pump motor. 3.3 If maintenance follows, isolate
+      the motor and bleed the accumulator and system pressure to zero (see...
+  [4] hydraulic_system_maintenance.txt  (chunk 1, score 0.638, USED)
+      2. Start-up Procedure 2.1 Check the oil level in the reservoir sight glass is
+      between the minimum and maximum marks. 2.2 Check the oil temperature is above 15
+      degrees Celsius; cold oil is too viscous and can cause pump cavitati...
+--------------------------------------------------------------------------------------------
+ANSWER  [status: answered]
+  A whining noise from a hydraulic pump is usually caused by cavitation from a low oil
+  level, a clogged suction strainer, or cold oil; or aeration from an air leak on the
+  suction side [1].
+
+  Sources: hydraulic_system_maintenance.txt
+  (retrieval 11 ms, generation 2140 ms)
+============================================================================================
+
+============================================================================================
+QUESTION: What PPE is required for hydraulic work?
+--------------------------------------------------------------------------------------------
+RETRIEVED CHUNKS
+  [1] machine_safety_lockout_tagout.txt  (chunk 1, score 0.770, USED)
+      2. Personal Protective Equipment (PPE) Minimum PPE for maintenance work in
+      production areas: safety glasses, safety shoes, high-visibility vest and work
+      gloves. Additional PPE is required for specific tasks: 2.1 Electrical work...
+  [2] hydraulic_system_maintenance.txt  (chunk 0, score 0.688, USED)
+      Hydraulic System Maintenance and Operating Guide Equipment: Hydraulic power
+      units (HPU) for presses and lifting tables Document type: Equipment operating
+      procedure Revision: 2.3 1. System Overview A hydraulic power unit consist...
+  [3] machine_safety_lockout_tagout.txt  (chunk 3, score 0.686, USED)
+      Step 4 - Isolate: Open the main electrical isolator, close hydraulic and
+      pneumatic supply valves, and disconnect any other energy sources. Step 5 - Lock
+      and tag: Each worker attaches their own personal padlock and a signed tag ...
+  [4] preventive_maintenance_schedule.txt  (chunk 4, score 0.675, USED)
+      5. Quarterly Tasks (every 3 months) - Temperature sensors and transmitters:
+      calibration check against a reference thermometer (see Sensor Calibration
+      Procedure). - Pressure transmitters: zero and span check. - Hydraulic oil: ta...
+--------------------------------------------------------------------------------------------
+ANSWER  [status: answered]
+  Based on the provided context, the minimum PPE required for maintenance work in
+  production areas includes safety glasses, safety shoes, a high-visibility vest, and work
+  gloves [1].
+
+  For specific hydraulic work, an additional face shield is required because pressurised
+  fluid can penetrate the skin [1].
+
+  Sources: machine_safety_lockout_tagout.txt
+  (retrieval 12 ms, generation 1703 ms)
+============================================================================================
+
+============================================================================================
+QUESTION: How often should I replace hydraulic hoses and what oil grade should I use?
+--------------------------------------------------------------------------------------------
+RETRIEVED CHUNKS
+  [1] hydraulic_system_maintenance.txt  (chunk 4, score 0.819, USED)
+      5. Hose Inspection 5.1 Inspect hoses weekly for abrasion, cracking, bulging and
+      leaking fittings. 5.2 Never check for leaks with your hand. Pinhole leaks can
+      inject oil under the skin; use a piece of cardboard. 5.3 Replace hose...
+  [2] hydraulic_system_maintenance.txt  (chunk 3, score 0.754, USED)
+      4. Oil and Filter Maintenance 4.1 Use ISO VG 46 anti-wear hydraulic oil only.
+      Never mix oil brands or grades. 4.2 Normal operating oil temperature is 40 to 55
+      degrees Celsius. Above 60 degrees Celsius oil degrades quickly. 4.3 ...
+  [3] preventive_maintenance_schedule.txt  (chunk 4, score 0.686, USED)
+      5. Quarterly Tasks (every 3 months) - Temperature sensors and transmitters:
+      calibration check against a reference thermometer (see Sensor Calibration
+      Procedure). - Pressure transmitters: zero and span check. - Hydraulic oil: ta...
+  [4] preventive_maintenance_schedule.txt  (chunk 5, score 0.682, USED)
+      7. Every 6 Months - Electric motors above 7.5 kW: insulation resistance test,
+      recorded for trending. - Couplings: check alignment of motor and gearbox shafts.
+      - Safety interlocks on guards: full functional test (SC). 8. Annuall...
+--------------------------------------------------------------------------------------------
+ANSWER  [status: answered]
+  Based on the provided documents:
+
+  1. **Hose replacement frequency:** Replace hoses every 6 years or immediately if damaged
+  [1].
+  2. **Oil grade:** Use ISO VG 46 anti-wear hydraulic oil only [2].
+
+  Sources: hydraulic_system_maintenance.txt
+  (retrieval 13 ms, generation 1646 ms)
+============================================================================================
+
+============================================================================================
+QUESTION: What is the torque specification for the conveyor gearbox mounting bolts?
+--------------------------------------------------------------------------------------------
+RETRIEVED CHUNKS
+  [1] conveyor_belt_maintenance_manual.txt  (chunk 5, score 0.702, USED)
+      4. Monthly Inspection 4.1 Check roller and pulley alignment with a straight edge
+      or laser alignment tool. Pulleys must be square to the conveyor centreline
+      within 1 mm per 300 mm of pulley face width. 4.2 Inspect drive pulley l...
+  [2] conveyor_belt_maintenance_manual.txt  (chunk 3, score 0.698, USED)
+      3. Weekly Inspection 3.1 Belt tension: With the conveyor stopped and locked out,
+      measure belt sag midway between two carrying idlers. Sag should be between 1%
+      and 2% of the idler spacing. For idlers spaced 1.2 m apart, acceptab...
+  [3] conveyor_belt_maintenance_manual.txt  (chunk 8, score 0.668, USED)
+      6.6 A damaged splice that "slaps" each time it passes over a pulley. Corrective
+      action: stop the conveyor and apply lockout/tagout, check and adjust tension
+      (section 3.1), check alignment (section 4.1), spin rollers to find sei...
+  [4] preventive_maintenance_schedule.txt  (chunk 5, score 0.648, USED)
+      7. Every 6 Months - Electric motors above 7.5 kW: insulation resistance test,
+      recorded for trending. - Couplings: check alignment of motor and gearbox shafts.
+      - Safety interlocks on guards: full functional test (SC). 8. Annuall...
+--------------------------------------------------------------------------------------------
+ANSWER  [status: not_in_context]
+  The knowledge base does not contain sufficient information to answer this question.
+  (retrieval 13 ms, generation 1630 ms)
+============================================================================================
+
+============================================================================================
+QUESTION: Who invented the telephone?
+--------------------------------------------------------------------------------------------
+RETRIEVED CHUNKS
+  [1] sensor_calibration_procedure.txt  (chunk 6, score 0.425, below threshold 0.6)
+      5.4 For thermocouples, check polarity; reversed wires make the reading move in
+      the wrong direction. 5.5 For 4-20 mA transmitters, measure loop current. 0 mA
+      indicates a broken loop or no power; a current below 3.8 mA or above 2...
+  [2] conveyor_belt_maintenance_manual.txt  (chunk 0, score 0.408, below threshold 0.6)
+      Conveyor Belt Maintenance Manual Equipment: Industrial belt conveyor (troughed
+      and flat belt types) Document type: Maintenance manual Revision: 3.2 1. Purpose
+      This manual describes routine inspection and maintenance of belt con...
+  [3] preventive_maintenance_schedule.txt  (chunk 1, score 0.405, below threshold 0.6)
+      2. Daily Tasks (operator) - Conveyor belts: visual walk-down, check tracking and
+      listen for abnormal noise. - Hydraulic power units: check oil level in the sight
+      glass and look for leaks. - Air compressors: drain condensate fro...
+  [4] sensor_calibration_procedure.txt  (chunk 5, score 0.394, below threshold 0.6)
+      5. Temperature Sensor Not Displaying Readings 5.1 Check the HMI or display for
+      an error such as "open circuit", "out of range" or a reading stuck at a fixed
+      value. 5.2 Check wiring at the sensor head and the input card for loos...
+--------------------------------------------------------------------------------------------
+ANSWER  [status: out_of_scope]
+  The knowledge base does not contain sufficient information to answer this question.
+  (retrieval 9 ms)
+============================================================================================
+
+============================================================================================
+QUESTION: What is the capital of France?
+--------------------------------------------------------------------------------------------
+RETRIEVED CHUNKS
+  [1] preventive_maintenance_schedule.txt  (chunk 0, score 0.383, below threshold 0.6)
+      Preventive Maintenance Schedule Plant: Packaging and Assembly Lines 1 to 4
+      Document type: Preventive maintenance schedule Revision: 2026-A 1. How to Use
+      This Schedule Intervals are given in calendar time or operating hours, whi...
+  [2] preventive_maintenance_schedule.txt  (chunk 5, score 0.377, below threshold 0.6)
+      7. Every 6 Months - Electric motors above 7.5 kW: insulation resistance test,
+      recorded for trending. - Couplings: check alignment of motor and gearbox shafts.
+      - Safety interlocks on guards: full functional test (SC). 8. Annuall...
+  [3] preventive_maintenance_schedule.txt  (chunk 4, score 0.375, below threshold 0.6)
+      5. Quarterly Tasks (every 3 months) - Temperature sensors and transmitters:
+      calibration check against a reference thermometer (see Sensor Calibration
+      Procedure). - Pressure transmitters: zero and span check. - Hydraulic oil: ta...
+  [4] hydraulic_system_maintenance.txt  (chunk 3, score 0.369, below threshold 0.6)
+      4. Oil and Filter Maintenance 4.1 Use ISO VG 46 anti-wear hydraulic oil only.
+      Never mix oil brands or grades. 4.2 Normal operating oil temperature is 40 to 55
+      degrees Celsius. Above 60 degrees Celsius oil degrades quickly. 4.3 ...
+--------------------------------------------------------------------------------------------
+ANSWER  [status: out_of_scope]
+  The knowledge base does not contain sufficient information to answer this question.
+  (retrieval 8 ms)
+============================================================================================
+
+============================================================================================
+QUESTION: How do I reset my office laptop password?
+--------------------------------------------------------------------------------------------
+RETRIEVED CHUNKS
+  [1] machine_safety_lockout_tagout.txt  (chunk 5, score 0.567, below threshold 0.6)
+      4. Removing Locks and Restarting 4.1 Remove tools and materials, and reinstall
+      all guards. 4.2 Confirm all employees are clear of the machine. 4.3 Each worker
+      removes only their own lock and tag. 4.4 Notify affected employees t...
+  [2] machine_safety_lockout_tagout.txt  (chunk 4, score 0.534, below threshold 0.6)
+      Step 7 - Verify (try-out): Press the start button to confirm the machine does
+      not start, test for absence of voltage with an approved tester, and check that
+      pressure gauges read zero. Return the controls to OFF after the try-ou...
+  [3] machine_safety_lockout_tagout.txt  (chunk 2, score 0.523, below threshold 0.6)
+      3. Steps to Perform Before Any Repair (Lockout/Tagout Sequence) Step 1 -
+      Prepare: Identify all energy sources of the machine: electrical, hydraulic,
+      pneumatic, mechanical (springs, raised parts, flywheels), thermal and
+      chemical...
+  [4] machine_safety_lockout_tagout.txt  (chunk 3, score 0.513, below threshold 0.6)
+      Step 4 - Isolate: Open the main electrical isolator, close hydraulic and
+      pneumatic supply valves, and disconnect any other energy sources. Step 5 - Lock
+      and tag: Each worker attaches their own personal padlock and a signed tag ...
+--------------------------------------------------------------------------------------------
+ANSWER  [status: out_of_scope]
+  The knowledge base does not contain sufficient information to answer this question.
+  (retrieval 8 ms)
+============================================================================================
