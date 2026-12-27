@@ -1,0 +1,9 @@
+# Task 1 - Intelligent Maintenance Agent (Python 3.10+)
+# sqlite3 ships with Python, so no database driver is needed.
+langchain-core==1.9.7
+langchain-google-genai==4.6.1
+pydantic==2.14.4
+python-dotenv==1.2.5
+
+# Tests
+pytest==9.2.0
