@@ -1,0 +1,17 @@
+# One maintenance complaint per line. Lines starting with # are ignored.
+# --- Normal cases (from the assignment test table + typical shop-floor reports)
+Motor wiring is damaged
+Conveyor belt is making noise
+Temperature sensor is not responding
+Machine has stopped due to overheating
+The motor is overheating and producing a burning smell.
+The pressure gauge on line 2 shows zero even though the pump is running.
+Main breaker keeps tripping whenever the compressor starts.
+Gearbox on the mixer is leaking oil slowly, machine still running.
+There is a slight squeak from the packing station roller, not urgent.
+# --- Edge cases
+Something is wrong with the machine
+The machine suddenly stopped working.
+Proximity sensor gives false alarms and the robot arm keeps stopping mid-cycle.
+Please repaint the safety railing near bay 4 when convenient.
+asdf qwerty

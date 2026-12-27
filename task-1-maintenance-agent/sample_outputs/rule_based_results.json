@@ -1,0 +1,114 @@
+[
+    {
+        "complaint": "Motor wiring is damaged",
+        "category": "Electrical",
+        "priority": "High",
+        "reason": "Keyword scores {Electrical: 4, Mechanical: 0, Sensor: 0}; priority from severity keywords.",
+        "method": "rule_based",
+        "created_at": "2026-12-27T06:36:58.948541Z"
+    },
+    {
+        "complaint": "Conveyor belt is making noise",
+        "category": "Mechanical",
+        "priority": "Medium",
+        "reason": "Keyword scores {Electrical: 0, Mechanical: 6, Sensor: 0}; priority from severity keywords.",
+        "method": "rule_based",
+        "created_at": "2026-12-27T06:36:58.948999Z"
+    },
+    {
+        "complaint": "Temperature sensor is not responding",
+        "category": "Sensor",
+        "priority": "Medium",
+        "reason": "Keyword scores {Electrical: 0, Mechanical: 0, Sensor: 4}; priority from severity keywords.",
+        "method": "rule_based",
+        "created_at": "2026-12-27T06:36:58.949072Z"
+    },
+    {
+        "complaint": "Machine has stopped due to overheating",
+        "category": "Unknown",
+        "priority": "High",
+        "reason": "No known fault keywords found; priority from severity keywords.",
+        "method": "rule_based",
+        "created_at": "2026-12-27T06:36:58.949117Z"
+    },
+    {
+        "complaint": "The motor is overheating and producing a burning smell.",
+        "category": "Electrical",
+        "priority": "High",
+        "reason": "Keyword scores {Electrical: 3, Mechanical: 0, Sensor: 0}; priority from severity keywords.",
+        "method": "rule_based",
+        "created_at": "2026-12-27T06:36:58.949177Z"
+    },
+    {
+        "complaint": "The pressure gauge on line 2 shows zero even though the pump is running.",
+        "category": "Sensor",
+        "priority": "Medium",
+        "reason": "Keyword scores {Electrical: 0, Mechanical: 2, Sensor: 3}; priority from severity keywords.",
+        "method": "rule_based",
+        "created_at": "2026-12-27T06:36:58.949266Z"
+    },
+    {
+        "complaint": "Main breaker keeps tripping whenever the compressor starts.",
+        "category": "Electrical",
+        "priority": "High",
+        "reason": "Keyword scores {Electrical: 6, Mechanical: 0, Sensor: 0}; priority from severity keywords.",
+        "method": "rule_based",
+        "created_at": "2026-12-27T06:36:58.949333Z"
+    },
+    {
+        "complaint": "Gearbox on the mixer is leaking oil slowly, machine still running.",
+        "category": "Mechanical",
+        "priority": "Medium",
+        "reason": "Keyword scores {Electrical: 0, Mechanical: 5, Sensor: 0}; priority from severity keywords.",
+        "method": "rule_based",
+        "created_at": "2026-12-27T06:36:58.949415Z"
+    },
+    {
+        "complaint": "There is a slight squeak from the packing station roller, not urgent.",
+        "category": "Mechanical",
+        "priority": "Low",
+        "reason": "Keyword scores {Electrical: 0, Mechanical: 5, Sensor: 0}; priority from severity keywords.",
+        "method": "rule_based",
+        "created_at": "2026-12-27T06:36:58.949489Z"
+    },
+    {
+        "complaint": "Something is wrong with the machine",
+        "category": "Unknown",
+        "priority": "Medium",
+        "reason": "No known fault keywords found; priority from severity keywords.",
+        "method": "rule_based",
+        "created_at": "2026-12-27T06:36:58.949546Z"
+    },
+    {
+        "complaint": "The machine suddenly stopped working.",
+        "category": "Unknown",
+        "priority": "High",
+        "reason": "No known fault keywords found; priority from severity keywords.",
+        "method": "rule_based",
+        "created_at": "2026-12-27T06:36:58.949595Z"
+    },
+    {
+        "complaint": "Proximity sensor gives false alarms and the robot arm keeps stopping mid-cycle.",
+        "category": "Sensor",
+        "priority": "Medium",
+        "reason": "Keyword scores {Electrical: 0, Mechanical: 0, Sensor: 4}; priority from severity keywords.",
+        "method": "rule_based",
+        "created_at": "2026-12-27T06:36:58.949684Z"
+    },
+    {
+        "complaint": "Please repaint the safety railing near bay 4 when convenient.",
+        "category": "Unknown",
+        "priority": "Low",
+        "reason": "No known fault keywords found; priority from severity keywords.",
+        "method": "rule_based",
+        "created_at": "2026-12-27T06:36:58.949756Z"
+    },
+    {
+        "complaint": "asdf qwerty",
+        "category": "Unknown",
+        "priority": "Medium",
+        "reason": "No known fault keywords found; priority from severity keywords.",
+        "method": "rule_based",
+        "created_at": "2026-12-27T06:36:58.949802Z"
+    }
+]

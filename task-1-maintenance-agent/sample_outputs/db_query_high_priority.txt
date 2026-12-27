@@ -1,0 +1,31 @@
+[
+    {
+        "id": 12,
+        "complaint": "Proximity sensor gives false alarms and the robot arm keeps stopping mid-cycle.",
+        "category": "Sensor",
+        "priority": "High",
+        "reason": "The proximity sensor is malfunctioning with false alarms and causing the equipment to stop mid-cycle, creating a major production impact.",
+        "method": "llm",
+        "created_at": "2026-12-27T06:38:15Z"
+    },
+    {
+        "id": 11,
+        "complaint": "The machine suddenly stopped working.",
+        "category": "Unknown",
+        "priority": "High",
+        "reason": "The complaint is too vague to determine the root cause category, but the equipment stoppage makes the priority high.",
+        "method": "llm",
+        "created_at": "2026-12-27T06:38:14Z"
+    },
+    {
+        "id": 7,
+        "complaint": "Main breaker keeps tripping whenever the compressor starts.",
+        "category": "Electrical",
+        "priority": "High",
+        "reason": "The main breaker is tripping upon startup, which halts equipment operation and indicates an electrical fault.",
+        "method": "llm",
+        "created_at": "2026-12-27T06:38:09Z"
+    }
+]
+
+3 record(s). Totals by priority: {'High': 7, 'Low': 3, 'Medium': 4}

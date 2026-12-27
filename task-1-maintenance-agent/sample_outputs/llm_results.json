@@ -1,0 +1,128 @@
+[
+    {
+        "id": 1,
+        "complaint": "Motor wiring is damaged",
+        "category": "Electrical",
+        "priority": "High",
+        "reason": "Damaged motor wiring poses a serious safety and operational hazard, warranting high priority.",
+        "method": "llm",
+        "created_at": "2026-12-27T06:37:54Z"
+    },
+    {
+        "id": 2,
+        "complaint": "Conveyor belt is making noise",
+        "category": "Mechanical",
+        "priority": "Medium",
+        "reason": "The conveyor belt making noise indicates a degraded mechanical condition with abnormal operation.",
+        "method": "llm",
+        "created_at": "2026-12-27T06:37:55Z"
+    },
+    {
+        "id": 3,
+        "complaint": "Temperature sensor is not responding",
+        "category": "Sensor",
+        "priority": "High",
+        "reason": "The temperature sensor is not responding, which represents a critical device failure affecting monitoring functions.",
+        "method": "llm",
+        "created_at": "2026-12-27T06:37:58Z"
+    },
+    {
+        "id": 4,
+        "complaint": "Machine has stopped due to overheating",
+        "category": "Electrical",
+        "priority": "High",
+        "reason": "The machine has stopped due to serious overheating, which indicates a high-priority electrical root cause.",
+        "method": "llm",
+        "created_at": "2026-12-27T06:38:02Z"
+    },
+    {
+        "id": 5,
+        "complaint": "The motor is overheating and producing a burning smell.",
+        "category": "Electrical",
+        "priority": "High",
+        "reason": "The burning smell and motor overheating indicate a severe electrical fault posing a safety hazard.",
+        "method": "llm",
+        "created_at": "2026-12-27T06:38:06Z"
+    },
+    {
+        "id": 6,
+        "complaint": "The pressure gauge on line 2 shows zero even though the pump is running.",
+        "category": "Sensor",
+        "priority": "Medium",
+        "reason": "The pressure gauge is failing to provide a reading while the pump is still running, indicating a sensor or measurement device issue.",
+        "method": "llm",
+        "created_at": "2026-12-27T06:38:08Z"
+    },
+    {
+        "id": 7,
+        "complaint": "Main breaker keeps tripping whenever the compressor starts.",
+        "category": "Electrical",
+        "priority": "High",
+        "reason": "The main breaker is tripping upon startup, which halts equipment operation and indicates an electrical fault.",
+        "method": "llm",
+        "created_at": "2026-12-27T06:38:09Z"
+    },
+    {
+        "id": 8,
+        "complaint": "Gearbox on the mixer is leaking oil slowly, machine still running.",
+        "category": "Mechanical",
+        "priority": "Medium",
+        "reason": "The issue involves a gearbox leak on a moving part, which is mechanical, and the priority is medium because the equipment is still running despite the degradation.",
+        "method": "llm",
+        "created_at": "2026-12-27T06:38:10Z"
+    },
+    {
+        "id": 9,
+        "complaint": "There is a slight squeak from the packing station roller, not urgent.",
+        "category": "Mechanical",
+        "priority": "Low",
+        "reason": "The complaint describes a slight squeak from a roller, which is a minor mechanical noise with no impact on production.",
+        "method": "llm",
+        "created_at": "2026-12-27T06:38:12Z"
+    },
+    {
+        "id": 10,
+        "complaint": "Something is wrong with the machine",
+        "category": "Unknown",
+        "priority": "Medium",
+        "reason": "The complaint is too vague to identify a specific fault category, and the severity is uncertain.",
+        "method": "llm",
+        "created_at": "2026-12-27T06:38:13Z"
+    },
+    {
+        "id": 11,
+        "complaint": "The machine suddenly stopped working.",
+        "category": "Unknown",
+        "priority": "High",
+        "reason": "The complaint is too vague to determine the root cause category, but the equipment stoppage makes the priority high.",
+        "method": "llm",
+        "created_at": "2026-12-27T06:38:14Z"
+    },
+    {
+        "id": 12,
+        "complaint": "Proximity sensor gives false alarms and the robot arm keeps stopping mid-cycle.",
+        "category": "Sensor",
+        "priority": "High",
+        "reason": "The proximity sensor is malfunctioning with false alarms and causing the equipment to stop mid-cycle, creating a major production impact.",
+        "method": "llm",
+        "created_at": "2026-12-27T06:38:15Z"
+    },
+    {
+        "id": 13,
+        "complaint": "Please repaint the safety railing near bay 4 when convenient.",
+        "category": "Mechanical",
+        "priority": "Low",
+        "reason": "The complaint is a routine cosmetic request to repaint a safety railing with no impact on production.",
+        "method": "llm",
+        "created_at": "2026-12-27T06:38:16Z"
+    },
+    {
+        "id": 14,
+        "complaint": "asdf qwerty",
+        "category": "Unknown",
+        "priority": "Low",
+        "reason": "The complaint consists of random text and does not contain enough information to identify a maintenance issue.",
+        "method": "llm",
+        "created_at": "2026-12-27T06:38:19Z"
+    }
+]
