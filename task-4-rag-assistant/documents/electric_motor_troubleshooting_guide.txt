@@ -1,0 +1,45 @@
+Electric Motor Troubleshooting Guide
+Equipment: Three-phase AC induction motors (0.75 kW to 75 kW)
+Document type: Troubleshooting guide
+Revision: 2.0
+
+1. Before You Start
+All electrical troubleshooting must be done by a qualified electrician. Measurements on live equipment require arc-rated PPE. Any mechanical inspection of the motor or driven load requires the motor to be isolated and locked out first (see the Machine Safety and Lockout/Tagout Procedure).
+
+2. Motor Overheating
+Normal frame temperature for a class F insulated motor is up to 80 degrees Celsius measured on the frame. If the frame is too hot to touch for more than a few seconds, or the thermal protection trips, treat it as overheating.
+Possible causes and checks:
+2.1 Overload: Measure running current on all three phases with a clamp meter and compare it with the full-load current (FLC) on the nameplate. Current above FLC means the driven load is too heavy or mechanically binding.
+2.2 Blocked cooling: Check that the fan cover is not clogged with dust and the cooling fan is intact. Clean fins with compressed air.
+2.3 Phase imbalance or single phasing: Measure the voltage between phases. Imbalance above 2% causes significant extra heating. A missing phase (blown fuse, loose terminal) causes the motor to hum, run hot and often fail to start.
+2.4 Low or high supply voltage: Voltage should be within plus or minus 10% of the nameplate value.
+2.5 Too many starts per hour: Frequent starts heat the windings. Check the process control logic.
+2.6 Bearing failure: A failing bearing increases friction and heat at the drive end. Check bearing noise and temperature.
+If the motor emits a burning smell or smoke, stop it immediately, isolate the supply, and do not restart it until the windings have been tested with an insulation resistance tester.
+
+3. Motor Will Not Start
+3.1 Check that the supply is present at the starter and the isolator is on.
+3.2 Check control circuit fuses and the overload relay; reset the overload only after finding the cause of the trip.
+3.3 Check for an emergency stop that is still latched.
+3.4 If the motor hums but does not turn, suspect single phasing or a mechanically seized load. Isolate immediately to avoid burning the winding.
+3.5 For motors on a variable frequency drive (VFD), read the fault code on the drive display and refer to the drive manual.
+
+4. Breaker or Overload Repeatedly Tripping
+4.1 Measure insulation resistance between each winding and earth using a 500 V or 1000 V insulation tester. Values below 1 megaohm indicate damp or damaged insulation; the motor must be dried or rewound.
+4.2 Check the cable and terminal box for damaged insulation, burnt terminals or moisture.
+4.3 Check that the breaker or overload setting matches the motor full-load current.
+4.4 Check for a mechanical jam in the driven equipment.
+
+5. Abnormal Noise and Vibration in Motors
+5.1 Humming that changes with load usually has an electrical cause (imbalance, loose winding).
+5.2 Rumbling or growling that continues when the power is switched off while the motor is coasting is a bearing problem.
+5.3 Vibration at running speed is usually caused by misalignment of the motor and load shaft coupling, an unbalanced fan or pulley, or a loose base. Check coupling alignment with a dial indicator or laser tool; tolerance is 0.05 mm offset for 1500 rpm motors.
+
+6. Insulation Resistance Testing Procedure
+6.1 Isolate and lock out the motor, disconnect the supply cables at the terminal box.
+6.2 Connect the tester between one phase and the motor frame, apply the test voltage for 60 seconds and record the reading.
+6.3 Repeat for each phase. Record results in the maintenance log so trends can be tracked.
+6.4 Discharge the winding to earth after testing.
+
+7. Motor Bearing Greasing
+Grease motor bearings at the interval on the motor lubrication plate, typically every 2000 to 4000 operating hours, with polyurea grease. Run the motor for 10 minutes with the drain plug open so excess grease can escape.

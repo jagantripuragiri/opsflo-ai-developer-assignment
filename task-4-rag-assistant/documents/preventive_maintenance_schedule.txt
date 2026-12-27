@@ -1,0 +1,50 @@
+Preventive Maintenance Schedule
+Plant: Packaging and Assembly Lines 1 to 4
+Document type: Preventive maintenance schedule
+Revision: 2026-A
+
+1. How to Use This Schedule
+Intervals are given in calendar time or operating hours, whichever comes first. Completed tasks must be signed off in the computerised maintenance management system (CMMS). Overdue safety-critical tasks (marked SC) must be escalated to the maintenance supervisor.
+
+2. Daily Tasks (operator)
+- Conveyor belts: visual walk-down, check tracking and listen for abnormal noise.
+- Hydraulic power units: check oil level in the sight glass and look for leaks.
+- Air compressors: drain condensate from the receiver tank.
+- All machines: check guards and emergency stops are in place (SC).
+- Sensors: confirm HMI displays show live readings for temperature and pressure.
+
+3. Weekly Tasks
+- Conveyor belts: check belt tension and sag, inspect belt surface and splices, spin return idlers.
+- Emergency pull-cords on conveyors: functional test (SC).
+- Hydraulic systems: inspect hoses for abrasion, bulging and weeping fittings.
+- Compressors: check belt tension and clean the intake filter.
+
+4. Monthly Tasks
+- Conveyors: check pulley and roller alignment, check gearbox oil level, adjust belt scrapers, lubricate take-up screws.
+- Emergency stop buttons on all machines: functional test (SC).
+- Electric motors: check frame temperature and running current under load, clean cooling fins.
+- Proximity and photoelectric sensors: clean lenses and check mounting brackets for looseness.
+
+5. Quarterly Tasks (every 3 months)
+- Temperature sensors and transmitters: calibration check against a reference thermometer (see Sensor Calibration Procedure).
+- Pressure transmitters: zero and span check.
+- Hydraulic oil: take an oil sample for particle count and water content analysis.
+- Electrical panels: thermal imaging scan of terminals and breakers to find hot spots.
+
+6. Every 500 Operating Hours
+- Grease conveyor pulley bearings (lithium-complex NLGI 2).
+- Replace hydraulic return-line filter elements if the filter indicator shows red.
+
+7. Every 6 Months
+- Electric motors above 7.5 kW: insulation resistance test, recorded for trending.
+- Couplings: check alignment of motor and gearbox shafts.
+- Safety interlocks on guards: full functional test (SC).
+
+8. Annually
+- Full calibration of all safety-related sensors and pressure switches (SC).
+- Replace hydraulic oil if the oil analysis shows contamination, otherwise every 4000 hours.
+- Replace gearbox oil (ISO VG 220) on conveyor drives.
+- Lockout/tagout procedure review and refresher training for all maintenance staff (SC).
+
+9. Inspection Frequency Rationale
+Components with high wear rates or safety impact (belts, emergency stops, hydraulic hoses) are inspected most often. Intervals may be shortened for equipment running three shifts or in dusty, wet or high-temperature environments. Intervals should be reviewed every year using breakdown history from the CMMS.

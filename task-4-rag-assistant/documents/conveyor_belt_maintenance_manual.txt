@@ -1,0 +1,49 @@
+Conveyor Belt Maintenance Manual
+Equipment: Industrial belt conveyor (troughed and flat belt types)
+Document type: Maintenance manual
+Revision: 3.2
+
+1. Purpose
+This manual describes routine inspection and maintenance of belt conveyors used on the packaging and material-handling lines. Following it reduces unplanned downtime, extends belt life and prevents injuries caused by moving parts.
+
+2. Daily Visual Inspection (performed by the operator at shift start)
+2.1 Walk the full length of the conveyor while it is running empty.
+2.2 Check that the belt runs centred on the head and tail pulleys. A belt that drifts more than 25 mm toward one side is mistracking and must be reported.
+2.3 Listen for squealing, grinding or knocking. Squealing usually indicates a slipping belt or a dry bearing; grinding or knocking usually indicates a seized or damaged roller (idler).
+2.4 Look for material build-up on pulleys, rollers and the belt underside. Build-up changes the effective pulley diameter and is a common cause of mistracking.
+2.5 Check that all guards and emergency pull-cords are in place and undamaged.
+
+3. Weekly Inspection
+3.1 Belt tension: With the conveyor stopped and locked out, measure belt sag midway between two carrying idlers. Sag should be between 1% and 2% of the idler spacing. For idlers spaced 1.2 m apart, acceptable sag is 12 mm to 24 mm.
+3.2 If sag is above 2%, increase tension using the take-up screws, turning both sides equally to keep the tail pulley square. If sag is below 1%, the belt is over-tensioned, which overloads bearings and shortens belt life.
+3.3 Inspect the belt surface for cuts, cracks, frayed edges and worn cover. Cuts longer than 50 mm or exposing the carcass require replacement or vulcanised repair.
+3.4 Inspect mechanical splices for lifting or missing fasteners.
+3.5 Spin each return idler by hand. Any idler that does not turn freely, wobbles or makes noise must be replaced.
+
+4. Monthly Inspection
+4.1 Check roller and pulley alignment with a straight edge or laser alignment tool. Pulleys must be square to the conveyor centreline within 1 mm per 300 mm of pulley face width.
+4.2 Inspect drive pulley lagging for wear. Replace lagging when grooves are worn smooth or rubber is peeling.
+4.3 Inspect belt scrapers (cleaners) and adjust blade pressure so the blade touches the belt evenly without causing chatter.
+4.4 Check gearbox oil level through the sight glass and top up with the specified ISO VG 220 gear oil.
+
+5. Lubrication
+5.1 Grease pulley bearings every 500 operating hours with lithium-complex NLGI 2 grease.
+5.2 Apply grease slowly until a small amount of fresh grease appears at the seal. Over-greasing causes overheating of the bearing.
+5.3 Sealed-for-life idlers must not be greased.
+5.4 Lubricate take-up screws and chain drives monthly.
+
+6. Belt Vibration
+Unusual vibration of a conveyor belt is usually caused by one of the following, in order of likelihood:
+6.1 Incorrect belt tension (too loose causes flapping and slip, too tight overloads bearings).
+6.2 Misaligned rollers or pulleys causing the belt to oscillate sideways.
+6.3 A damaged, seized or out-of-round roller.
+6.4 Material build-up on pulleys or rollers.
+6.5 Worn or loose pulley bearings, or loose mounting bolts on the frame.
+6.6 A damaged splice that "slaps" each time it passes over a pulley.
+Corrective action: stop the conveyor and apply lockout/tagout, check and adjust tension (section 3.1), check alignment (section 4.1), spin rollers to find seized ones, clean pulleys, and tighten frame bolts. If vibration continues after these checks, inspect drive bearings and the gearbox (see the troubleshooting guide).
+
+7. Safety Rules Specific to Conveyors
+7.1 Never reach into a running conveyor, nip point or pulley area.
+7.2 Never remove guards while the conveyor can be energised.
+7.3 Always stop the conveyor and apply lockout/tagout before cleaning, adjusting tension or replacing rollers.
+7.4 Test the emergency pull-cord weekly; the conveyor must stop within 2 seconds.

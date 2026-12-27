@@ -1,0 +1,41 @@
+Sensor Calibration and Troubleshooting Procedure
+Equipment: Temperature sensors (RTD PT100 and thermocouple type K), pressure transmitters, proximity sensors
+Document type: Operating procedure
+Revision: 1.4
+
+1. Why Calibration Matters
+Sensors drift over time because of vibration, heat cycling and contamination. An uncalibrated temperature sensor can cause overheating to go unnoticed or trigger false alarms that stop production. Calibration compares the sensor's reading with a trusted reference and corrects any error.
+
+2. Calibration Frequency
+- Process temperature sensors: every 3 months.
+- Safety-related temperature and pressure sensors: every 12 months full calibration, plus the quarterly check.
+- Sensors that have been replaced, dropped or exposed to temperatures outside their rating: calibrate before returning to service.
+
+3. Equipment Needed
+- Reference thermometer or dry-block temperature calibrator with a valid calibration certificate.
+- Multimeter or loop calibrator capable of measuring 4-20 mA.
+- Pressure hand pump with reference gauge (for pressure transmitters).
+- Calibration record sheet.
+
+4. Recommended Procedure for Temperature Sensor Calibration
+4.1 Inform the operator and put the control loop into manual mode so the calibration does not disturb the process. Apply lockout/tagout if the sensor must be removed from the equipment.
+4.2 Remove the sensor from its thermowell and insert it into the dry-block calibrator next to the reference probe.
+4.3 Check at least three points across the operating range, for example 0, 50 and 100 degrees Celsius. Allow the reading to stabilise for 5 minutes at each point.
+4.4 Record the sensor reading (or transmitter output in mA) and the reference reading at each point.
+4.5 Acceptable error: within plus or minus 0.5 degrees Celsius for RTD PT100 sensors and within plus or minus 2.2 degrees Celsius for type K thermocouples.
+4.6 If the error is outside the tolerance, adjust the transmitter zero and span and repeat the check. If it still cannot be brought into tolerance, replace the sensor.
+4.7 Reinstall the sensor with heat transfer paste in the thermowell, return the loop to automatic mode and confirm the reading on the HMI matches the reference.
+4.8 Attach a calibration label showing the date and the next due date, and record results in the CMMS.
+
+5. Temperature Sensor Not Displaying Readings
+5.1 Check the HMI or display for an error such as "open circuit", "out of range" or a reading stuck at a fixed value.
+5.2 Check wiring at the sensor head and the input card for loose, corroded or broken connections.
+5.3 For RTDs, measure resistance at the sensor: about 100 ohms at 0 degrees Celsius and about 138.5 ohms at 100 degrees Celsius. An infinite reading means an open circuit (broken element or wire).
+5.4 For thermocouples, check polarity; reversed wires make the reading move in the wrong direction.
+5.5 For 4-20 mA transmitters, measure loop current. 0 mA indicates a broken loop or no power; a current below 3.8 mA or above 20.5 mA indicates a transmitter fault.
+
+6. Proximity Sensor False Triggering
+6.1 Clean the sensing face; metal dust and coolant can cause false detection.
+6.2 Check the sensing distance is within the rated range and the target is centred.
+6.3 Check the mounting bracket is tight; vibration can move the sensor.
+6.4 Check for electrical noise from nearby VFD cables; use shielded cable and route sensor cables separately.

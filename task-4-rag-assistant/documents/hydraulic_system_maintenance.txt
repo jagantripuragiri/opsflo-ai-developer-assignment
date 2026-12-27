@@ -1,0 +1,37 @@
+Hydraulic System Maintenance and Operating Guide
+Equipment: Hydraulic power units (HPU) for presses and lifting tables
+Document type: Equipment operating procedure
+Revision: 2.3
+
+1. System Overview
+A hydraulic power unit consists of a reservoir, an electric motor driving a pump, pressure relief valve, directional control valves, filters, hoses and actuators (cylinders). Normal operating pressure for the press line is 160 bar; the relief valve is set to 180 bar.
+
+2. Start-up Procedure
+2.1 Check the oil level in the reservoir sight glass is between the minimum and maximum marks.
+2.2 Check the oil temperature is above 15 degrees Celsius; cold oil is too viscous and can cause pump cavitation. Use the tank heater if needed.
+2.3 Start the pump motor with all directional valves in neutral and let the system circulate for 5 minutes.
+2.4 Check the pressure gauge reaches normal operating pressure and there are no leaks.
+2.5 Cycle each actuator slowly two or three times to remove trapped air.
+
+3. Shutdown Procedure
+3.1 Return all actuators to their rest position and lower any raised loads.
+3.2 Stop the pump motor.
+3.3 If maintenance follows, isolate the motor and bleed the accumulator and system pressure to zero (see the lockout/tagout procedure).
+
+4. Oil and Filter Maintenance
+4.1 Use ISO VG 46 anti-wear hydraulic oil only. Never mix oil brands or grades.
+4.2 Normal operating oil temperature is 40 to 55 degrees Celsius. Above 60 degrees Celsius oil degrades quickly.
+4.3 Replace filter elements when the clogging indicator turns red, or every 500 hours.
+4.4 Send an oil sample for analysis every 3 months; replace the oil if contamination exceeds ISO 4406 code 18/16/13 or water content exceeds 0.1%.
+
+5. Hose Inspection
+5.1 Inspect hoses weekly for abrasion, cracking, bulging and leaking fittings.
+5.2 Never check for leaks with your hand. Pinhole leaks can inject oil under the skin; use a piece of cardboard.
+5.3 Replace hoses every 6 years or immediately if damaged.
+
+6. Troubleshooting
+6.1 Noisy pump (whining or rattling): usually cavitation from low oil level, a clogged suction strainer, or cold oil; or aeration from an air leak on the suction side.
+6.2 System overheating: relief valve set too low and continuously dumping, worn pump with high internal leakage, dirty oil cooler, or low oil level.
+6.3 Slow or jerky cylinder movement: air in the system, worn cylinder seals, or low pump output.
+6.4 Pressure cannot be reached: relief valve stuck open, worn pump, or major internal leak in a valve.
+6.5 External leaks: tighten fittings with the system depressurised; replace damaged seals or hoses.

@@ -1,0 +1,44 @@
+Machine Safety and Lockout/Tagout (LOTO) Procedure
+Applies to: All production equipment, conveyors, motors, presses, hydraulic and pneumatic systems
+Document type: Safety instruction
+Revision: 5.1
+
+1. Purpose
+Lockout/tagout prevents the unexpected start-up of machinery or release of stored energy while maintenance or repair work is being carried out. No maintenance, repair, cleaning, adjustment or jam clearing may be performed on equipment until this procedure has been completed.
+
+2. Personal Protective Equipment (PPE)
+Minimum PPE for maintenance work in production areas: safety glasses, safety shoes, high-visibility vest and work gloves. Additional PPE is required for specific tasks:
+2.1 Electrical work on live circuits: arc-rated face shield, arc-rated clothing and insulated gloves rated for the voltage.
+2.2 Hydraulic work: face shield, because pressurised fluid can penetrate skin.
+2.3 Work above 1.8 metres: fall-arrest harness.
+2.4 Noisy areas above 85 dB: hearing protection.
+
+3. Steps to Perform Before Any Repair (Lockout/Tagout Sequence)
+Step 1 - Prepare: Identify all energy sources of the machine: electrical, hydraulic, pneumatic, mechanical (springs, raised parts, flywheels), thermal and chemical.
+Step 2 - Notify: Inform the operator and all affected employees that the machine will be shut down and locked out.
+Step 3 - Shut down: Stop the machine using the normal stopping procedure (not the emergency stop, unless in an emergency).
+Step 4 - Isolate: Open the main electrical isolator, close hydraulic and pneumatic supply valves, and disconnect any other energy sources.
+Step 5 - Lock and tag: Each worker attaches their own personal padlock and a signed tag to every isolation point. Never use another person's lock.
+Step 6 - Release stored energy: Bleed hydraulic and pneumatic pressure to zero, block or lower raised parts, wait for flywheels and rotating parts to stop, and discharge capacitors.
+Step 7 - Verify (try-out): Press the start button to confirm the machine does not start, test for absence of voltage with an approved tester, and check that pressure gauges read zero. Return the controls to OFF after the try-out.
+Only after Step 7 is complete may repair work begin.
+
+4. Removing Locks and Restarting
+4.1 Remove tools and materials, and reinstall all guards.
+4.2 Confirm all employees are clear of the machine.
+4.3 Each worker removes only their own lock and tag.
+4.4 Notify affected employees that the machine is about to be restarted.
+4.5 Restore energy and test the machine under supervision.
+
+5. General Machine Safety Rules
+5.1 Never bypass, remove or disable machine guards or safety interlocks.
+5.2 Emergency stop buttons must be tested monthly and must never be used as a normal stop.
+5.3 Report damaged guards, missing labels or faulty interlocks immediately; the machine must not be operated until repaired.
+5.4 Do not wear loose clothing, jewellery or long untied hair near rotating machinery.
+5.5 Keep walkways and areas around machines clear of tools, oil and debris.
+
+6. Emergency Response
+6.1 In case of fire on electrical equipment, isolate the power if it is safe to do so and use a CO2 extinguisher. Never use water on live electrical equipment.
+6.2 In case of electric shock, do not touch the person until the power has been switched off. Call the emergency number and start first aid if trained.
+6.3 In case of a hydraulic injection injury, treat it as a medical emergency even if the wound looks small.
+6.4 Report all incidents and near misses to the shift supervisor within the same shift.
