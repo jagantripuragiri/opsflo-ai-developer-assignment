@@ -1,0 +1,24 @@
+# Environments & secrets
+.venv/
+venv/
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Generated runtime data (rebuilt on demand)
+task-1-maintenance-agent/database/*.db
+task-4-rag-assistant/vector_db/*
+!task-4-rag-assistant/vector_db/.gitkeep
+task-4-rag-assistant/logs/*.jsonl
+!task-4-rag-assistant/logs/.gitkeep
+.model_cache/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
